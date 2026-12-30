@@ -196,11 +196,7 @@
             <h2>3. Camera, Microphone and Activity Information</h2>
 
             <h3>Camera</h3>
-            <p>The camera is used only for challenges and code setup: scanning a QR code or barcode, the smile selfie challenge, the object photo challenge and the Photo Match challenge. For QR/barcode scanning, smile detection and object labeling, images are processed on your device using Google ML Kit. The Photo Match challenge uses the App's own image-comparison algorithm on your device; it does not use ML Kit for photo matching.</p>
-
-            <p>For the Photo Match challenge, you can capture and save up to five reference photos for an alarm. When that alarm rings, you use the camera to capture a new photo, which the App temporarily processes in memory and compares with the reference photos. The comparison checks image details such as brightness, edges and colour distribution. Reference photos are stored in the App's private storage on your device. The newly captured challenge image is not saved as a separate photo file. The App does not upload Photo Match reference photos or captured challenge images to our servers.</p>
-
-            <p>ML Kit may send diagnostic and usage information to Google, such as device information, app information and performance data, as described in the ML Kit documentation and Google's applicable policies.</p>
+           <p>The camera is used only for challenges and code setup: scanning a QR code or barcode, the smile selfie challenge and the object photo challenge. Images are analyzed on your device with Google ML Kit. The App does not save or upload camera images. ML Kit may send diagnostic and usage information to Google, such as device information, app information and performance data.</p>
 
             <h3>Microphone</h3>
             <p>The microphone is used only for the Read Aloud challenge. The App does not record, save or receive your audio. Speech is converted to text by the speech recognition service on your device (for example, Google's), which may process the audio online under that provider's privacy policy. The App only compares the returned text with the sentence on screen.</p>
